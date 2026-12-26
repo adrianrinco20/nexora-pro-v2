@@ -1,0 +1,26 @@
+NEXORA PRO V2
+© 2026 NEXORA. Todos los derechos reservados sobre la aplicación.
+Puedes instalarla y usarla gratis. No está afiliada a Garena, Free Fire, Google, Xiaomi ni Genymobile.
+
+NEXORA usa estos programas libres. Cada uno conserva su licencia, que está en esta carpeta.
+
+FFmpeg 9.1 (avcodec-63.dll, avformat-63.dll, avutil-61.dll, swresample-7.dll) — LGPL 2.1 o posterior
+  Sin modificar y enlazado de forma dinámica: puedes cambiar esas DLL por otras compatibles
+  (carpeta tools\scrcpy) y estudiar la app para depurar esos cambios.
+  Código fuente exacto: ffmpeg-9.1.tar.xz, en la misma página de GitHub donde se descarga NEXORA
+  y en https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+  Cómo se compiló: https://github.com/Genymobile/scrcpy/blob/v5.1/app/deps/ffmpeg.sh
+  Incluye dav1d 1.5.5 (BSD de 2 cláusulas) y zlib.
+
+scrcpy-server 5.1 — Apache 2.0, © Genymobile y Romain Vimont
+  «scrcpy-server» va sin modificar. «nexora-server» es una versión MODIFICADA por NEXORA:
+  acepta toques en fracciones de píxel.
+
+adb (Android Open Source Project) — Apache 2.0, ver adb-NOTICE.txt
+App del teléfono: biblioteca estándar de Kotlin 2.0.21, © JetBrains — Apache 2.0
+.NET 10 y WPF (.NET Foundation) — MIT, con los avisos de dotnet-avisos-de-terceros.txt
+Microsoft.Extensions.* — MIT (dotnet-MIT.txt)
+CommunityToolkit.Mvvm, WPF-UI, FFmpeg.AutoGen, NAudio, Velopack — MIT
+Vortice.Windows, Vortice.Mathematics, SharpGen — MIT
+Serilog, Serilog.Extensions.Hosting, Serilog.Sinks.File — Apache 2.0, © Serilog Contributors
+El texto de Apache 2.0 está en Apache-2.0-scrcpy.txt.
