@@ -20,6 +20,7 @@ Juega en tu PC con la pantalla de tu teléfono Android: imagen en vivo, sonido, 
 ## Qué hace
 
 - Teclas y mouse sobre los botones del juego, con editor visual y perfiles
+- Control de Xbox o compatible, con sus botones a tu gusto
 - Sensibilidad por arma, scripts de toques, pantalla completa, capturas y grabación
 
 ## Antes de jugar
